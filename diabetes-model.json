@@ -1,0 +1,339 @@
+{
+  "seed": 2026,
+  "totalRecords": 520,
+  "trainRecords": 390,
+  "testRecords": 130,
+  "baseRate": 0.612821,
+  "baseTrainScore": -113.0526,
+  "logisticIntercept": -1.4006,
+  "logisticL2": 0.001,
+  "logisticTrainScore": -44.5557,
+  "symptoms": [
+    {
+      "key": "polyuria",
+      "col": "Polyuria",
+      "label": "Frequent urination (Polyuria)"
+    },
+    {
+      "key": "polydipsia",
+      "col": "Polydipsia",
+      "label": "Excessive thirst (Polydipsia)"
+    },
+    {
+      "key": "suddenWeightLoss",
+      "col": "sudden weight loss",
+      "label": "Sudden weight loss"
+    },
+    {
+      "key": "weakness",
+      "col": "weakness",
+      "label": "Weakness"
+    },
+    {
+      "key": "polyphagia",
+      "col": "Polyphagia",
+      "label": "Excessive hunger (Polyphagia)"
+    },
+    {
+      "key": "genitalThrush",
+      "col": "Genital thrush",
+      "label": "Genital thrush"
+    },
+    {
+      "key": "visualBlurring",
+      "col": "visual blurring",
+      "label": "Visual blurring"
+    },
+    {
+      "key": "itching",
+      "col": "Itching",
+      "label": "Itching"
+    },
+    {
+      "key": "irritability",
+      "col": "Irritability",
+      "label": "Irritability"
+    },
+    {
+      "key": "delayedHealing",
+      "col": "delayed healing",
+      "label": "Delayed healing"
+    },
+    {
+      "key": "partialParesis",
+      "col": "partial paresis",
+      "label": "Partial muscle weakness (paresis)"
+    },
+    {
+      "key": "muscleStiffness",
+      "col": "muscle stiffness",
+      "label": "Muscle stiffness"
+    },
+    {
+      "key": "alopecia",
+      "col": "Alopecia",
+      "label": "Hair loss (Alopecia)"
+    },
+    {
+      "key": "obesity",
+      "col": "Obesity",
+      "label": "Obesity"
+    }
+  ],
+  "bernoulliSymptoms": [
+    {
+      "key": "polydipsia",
+      "label": "Excessive thirst (Polydipsia)",
+      "nYes": 176,
+      "posYes": 170,
+      "nNo": 214,
+      "posNo": 69,
+      "theta1": 0.9659090909090909,
+      "theta0": 0.32242990654205606,
+      "shift": 0.6434791843670349,
+      "trainScore": -69.79460531046662,
+      "gainOverBase": 43.25797406199504
+    },
+    {
+      "key": "polyuria",
+      "label": "Frequent urination (Polyuria)",
+      "nYes": 193,
+      "posYes": 181,
+      "nNo": 197,
+      "posNo": 58,
+      "theta1": 0.9378238341968912,
+      "theta0": 0.29441624365482233,
+      "shift": 0.6434075905420689,
+      "trainScore": -71.37452932647024,
+      "gainOverBase": 41.67805004599143
+    },
+    {
+      "key": "partialParesis",
+      "label": "Partial muscle weakness (paresis)",
+      "nYes": 175,
+      "posYes": 151,
+      "nNo": 215,
+      "posNo": 88,
+      "theta1": 0.8628571428571429,
+      "theta0": 0.40930232558139534,
+      "shift": 0.45355481727574753,
+      "trainScore": -93.55779084898762,
+      "gainOverBase": 19.494788523474043
+    },
+    {
+      "key": "suddenWeightLoss",
+      "label": "Sudden weight loss",
+      "nYes": 167,
+      "posYes": 144,
+      "nNo": 223,
+      "posNo": 95,
+      "theta1": 0.8622754491017964,
+      "theta0": 0.4260089686098655,
+      "shift": 0.43626648049193095,
+      "trainScore": -95.1350774338975,
+      "gainOverBase": 17.917501938564172
+    },
+    {
+      "key": "polyphagia",
+      "label": "Excessive hunger (Polyphagia)",
+      "nYes": 178,
+      "posYes": 142,
+      "nNo": 212,
+      "posNo": 97,
+      "theta1": 0.797752808988764,
+      "theta0": 0.45754716981132076,
+      "shift": 0.34020563917744323,
+      "trainScore": -102.40901813337094,
+      "gainOverBase": 10.64356123909073
+    },
+    {
+      "key": "alopecia",
+      "label": "Hair loss (Alopecia)",
+      "nYes": 137,
+      "posYes": 56,
+      "nNo": 253,
+      "posNo": 183,
+      "theta1": 0.40875912408759124,
+      "theta0": 0.7233201581027668,
+      "shift": -0.3145610340151756,
+      "trainScore": -105.04898129472505,
+      "gainOverBase": 8.003598077736612
+    },
+    {
+      "key": "irritability",
+      "label": "Irritability",
+      "nYes": 93,
+      "posYes": 80,
+      "nNo": 297,
+      "posNo": 159,
+      "theta1": 0.8602150537634409,
+      "theta0": 0.5353535353535354,
+      "shift": 0.3248615184099055,
+      "trainScore": -105.4236604330617,
+      "gainOverBase": 7.628918939399966
+    },
+    {
+      "key": "visualBlurring",
+      "label": "Visual blurring",
+      "nYes": 175,
+      "posYes": 132,
+      "nNo": 215,
+      "posNo": 107,
+      "theta1": 0.7542857142857143,
+      "theta0": 0.49767441860465117,
+      "shift": 0.25661129568106317,
+      "trainScore": -107.09719508795474,
+      "gainOverBase": 5.95538428450692
+    },
+    {
+      "key": "weakness",
+      "label": "Weakness",
+      "nYes": 238,
+      "posYes": 167,
+      "nNo": 152,
+      "posNo": 72,
+      "theta1": 0.7016806722689075,
+      "theta0": 0.47368421052631576,
+      "shift": 0.22799646174259175,
+      "trainScore": -108.65740900394717,
+      "gainOverBase": 4.395170368514499
+    },
+    {
+      "key": "muscleStiffness",
+      "label": "Muscle stiffness",
+      "nYes": 149,
+      "posYes": 104,
+      "nNo": 241,
+      "posNo": 135,
+      "theta1": 0.697986577181208,
+      "theta0": 0.5601659751037344,
+      "shift": 0.1378206020774736,
+      "trainScore": -111.42735038211734,
+      "gainOverBase": 1.6252289903443256
+    },
+    {
+      "key": "itching",
+      "label": "Itching",
+      "nYes": 189,
+      "posYes": 108,
+      "nNo": 201,
+      "posNo": 131,
+      "theta1": 0.5714285714285714,
+      "theta0": 0.6517412935323383,
+      "shift": -0.08031272210376694,
+      "trainScore": -112.4772338765975,
+      "gainOverBase": 0.5753454958641697
+    },
+    {
+      "key": "genitalThrush",
+      "label": "Genital thrush",
+      "nYes": 88,
+      "posYes": 60,
+      "nNo": 302,
+      "posNo": 179,
+      "theta1": 0.6818181818181818,
+      "theta0": 0.5927152317880795,
+      "shift": 0.08910295003010227,
+      "trainScore": -112.54805076922645,
+      "gainOverBase": 0.5045286032352152
+    },
+    {
+      "key": "obesity",
+      "label": "Obesity",
+      "nYes": 73,
+      "posYes": 50,
+      "nNo": 317,
+      "posNo": 189,
+      "theta1": 0.684931506849315,
+      "theta0": 0.5962145110410094,
+      "shift": 0.08871699580830561,
+      "trainScore": -112.61595736294515,
+      "gainOverBase": 0.43662200951651187
+    },
+    {
+      "key": "delayedHealing",
+      "label": "Delayed healing",
+      "nYes": 188,
+      "posYes": 118,
+      "nNo": 202,
+      "posNo": 121,
+      "theta1": 0.6276595744680851,
+      "theta0": 0.599009900990099,
+      "shift": 0.028649673477986082,
+      "trainScore": -112.97939628920794,
+      "gainOverBase": 0.07318308325372413
+    }
+  ],
+  "logisticWeights": [
+    {
+      "key": "polydipsia",
+      "label": "Excessive thirst (Polydipsia)",
+      "weight": 2.4604
+    },
+    {
+      "key": "polyuria",
+      "label": "Frequent urination (Polyuria)",
+      "weight": 2.4205
+    },
+    {
+      "key": "itching",
+      "label": "Itching",
+      "weight": -1.1625
+    },
+    {
+      "key": "partialParesis",
+      "label": "Partial muscle weakness (paresis)",
+      "weight": 0.9881
+    },
+    {
+      "key": "irritability",
+      "label": "Irritability",
+      "weight": 0.9841
+    },
+    {
+      "key": "alopecia",
+      "label": "Hair loss (Alopecia)",
+      "weight": -0.9442
+    },
+    {
+      "key": "suddenWeightLoss",
+      "label": "Sudden weight loss",
+      "weight": 0.7485
+    },
+    {
+      "key": "genitalThrush",
+      "label": "Genital thrush",
+      "weight": 0.7189
+    },
+    {
+      "key": "polyphagia",
+      "label": "Excessive hunger (Polyphagia)",
+      "weight": 0.5973
+    },
+    {
+      "key": "visualBlurring",
+      "label": "Visual blurring",
+      "weight": 0.5788
+    },
+    {
+      "key": "muscleStiffness",
+      "label": "Muscle stiffness",
+      "weight": -0.5599
+    },
+    {
+      "key": "weakness",
+      "label": "Weakness",
+      "weight": 0.4794
+    },
+    {
+      "key": "delayedHealing",
+      "label": "Delayed healing",
+      "weight": -0.407
+    },
+    {
+      "key": "obesity",
+      "label": "Obesity",
+      "weight": -0.3732
+    }
+  ]
+}
